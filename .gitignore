@@ -1,0 +1,25 @@
+﻿# Secrets & local runtime configs
+.env
+*.env
+.env.*
+!.env.example
+wazuh-passwords.txt
+*.pem
+*.key
+*.tar
+
+# Runtime logs, state & backups
+*.jsonl
+*.jsonl.*
+state.json
+state.json.bak
+*.bak
+*.old
+data/
+
+# Python & OS noise
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
