@@ -2,14 +2,14 @@
 
 **Real-time File Integrity Triage and Network Asset Visibility**
 
-![Wazuh](https://img.shields.io/badge/Wazuh-4.14-005EB8?logo=wazuh&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-Indexer-005EB8?logo=opensearch&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-OSS-F46800?logo=grafana&logoColor=white)
-![NetAlertX](https://img.shields.io/badge/NetAlertX-Docker-2496ED?logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-API-8E75B2?logo=googlegemini&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-NAT%20Lab-183A61?logo=virtualbox&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?logo=ubuntu&logoColor=white)
+[![Wazuh](https://img.shields.io/badge/Wazuh-4.14-005EB8?logo=wazuh&logoColor=white)](https://wazuh.com/)
+[![OpenSearch](https://img.shields.io/badge/OpenSearch-Indexer-005EB8?logo=opensearch&logoColor=white)](https://opensearch.org/)
+[![Grafana](https://img.shields.io/badge/Grafana-OSS-F46800?logo=grafana&logoColor=white)](https://grafana.com/)
+[![NetAlertX](https://img.shields.io/badge/NetAlertX-Docker-2496ED?logo=docker&logoColor=white)](https://github.com/jokob-sk/NetAlertX)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Gemini](https://img.shields.io/badge/Google%20Gemini-API-8E75B2?logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![VirtualBox](https://img.shields.io/badge/VirtualBox-NAT%20Lab-183A61?logo=virtualbox&logoColor=white)](https://www.virtualbox.org/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/server)
 
 An end-to-end, portable Security Operations Center (SOC) pipeline that combines **Wazuh SIEM/FIM**, **NetAlertX**, **Grafana** and **Google Gemini AI** to automate Tier-1 File Integrity Monitoring (FIM) alert triage and unify network asset visibility in a single real-time dashboard.
 
